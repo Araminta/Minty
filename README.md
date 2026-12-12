@@ -1,1 +1,1 @@
-# Minty
+Original Content for OpenSimulator
